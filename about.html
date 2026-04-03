@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Elegance Fashion Store – Our story, heritage, and commitment to luxury fashion since the 1920s.">
+  <title>Our Story — Elegance Fashion Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Elegance<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">Our Story</a></li>
+        <li><a href="sections.html">Categories</a></li>
+        <li><a href="styles.html">Trends</a></li>
+        <li><a href="gallery.html">Collection</a></li>
+        <li><a href="videos.html">Showcase</a></li>
+        <li><a href="animation.html">Digital Art</a></li>
+        <li><a href="contact.html">Team</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE BANNER ========== -->
+  <section class="page-banner">
+    <div class="container">
+      <h1 class="gold-text">Our Story</h1>
+      <p>A legacy of elegance, craftsmanship, and timeless style</p>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION WITH REFLECTION IMAGE ========== -->
+  <section class="section-pad" id="about-story">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-img">
+          <!-- MULTIMEDIA: GIMP Text Reflection Effect image -->
+          <img src="Images/our_story_typography.png" alt="Our Story – Text Reflection Effect created in GIMP">
+        </div>
+        <div class="about-text">
+          <h2 class="gold-text">A Heritage of Excellence</h2>
+          <p>Founded with a vision to redefine fashion, Elegance Fashion Store has been at the forefront of luxury retail since its inception. Our journey began with a simple belief: that everyone deserves to experience the confidence that comes from wearing exquisitely crafted garments.</p>
+          <p>From our humble origins as a boutique tailor shop to becoming a premier fashion destination, we have maintained our commitment to quality, craftsmanship, and personalized service. Each piece in our collection is carefully curated to reflect the latest trends while honoring timeless elegance.</p>
+          <p>Today, we continue to push boundaries, blending traditional artistry with modern innovation to create fashion that speaks to the soul.</p>
+          <a href="sections.html" class="btn" style="margin-top:1rem;">Explore Categories</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== INTERACTIVE MORPHING SECTION ========== -->
+  <section class="section-pad" style="background:var(--clr-surface);" id="morphing">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="gold-text">Then & Now</h2>
+        <div class="divider"></div>
+        <p>Click the image to see how our style has evolved over the decades</p>
+      </div>
+      <div class="grid-2 reveal">
+        <!-- MULTIMEDIA: Interactive Morphing – onclick JS toggles between Old (1920s tailor shop) and New (2026 boutique) -->
+        <div>
+          <div class="morph-container" id="morphContainer" onclick="toggleMorph()">
+            <img src="Images/tailor_shop_1920s.png" alt="Old Style – 1920s Tailor Shop (GIMP Morphing Pair)" id="morphOld" class="visible">
+            <img src="Images/luxury_boutique_2026.png" alt="New Style – 2026 Luxury Boutique (GIMP Morphing Pair)" id="morphNew" class="hidden">
+          </div>
+          <p class="morph-label" id="morphLabel">👆 Click to morph: Currently showing <strong>1920s Classic</strong></p>
+        </div>
+        <div class="about-text" style="display:flex;flex-direction:column;justify-content:center;">
+          <h2 class="gold-text">Evolution of Style</h2>
+          <p>Our journey from a classic 1920s tailor shop to a modern 2026 luxury boutique represents more than just a change in aesthetics — it's a transformation in how we approach fashion, service, and the entire shopping experience.</p>
+          <p>While the tools have changed, our dedication to impeccable craftsmanship and personalized attention remains the cornerstone of everything we do.</p>
+          <p style="color:var(--clr-gold);font-weight:600;margin-top:1rem;">← Click the image to see the transformation</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MARBLE SCULPTURE SHOWCASE ========== -->
+  <section class="section-pad" id="art">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <h2 class="gold-text">Fashion as Art</h2>
+          <p>At Elegance, we believe fashion transcends clothing — it is an art form. Our creative team explores the intersection of fashion and digital art, creating stunning visual pieces that celebrate the beauty of design.</p>
+          <p>This marble sculpture interpretation of a tailored suit represents our philosophy: fashion should be timeless, sculptural, and crafted with the precision of fine art.</p>
+        </div>
+        <div class="about-img">
+          <!-- MULTIMEDIA: GIMP artistic effect – marble sculpture interpretation -->
+          <img src="Images/marble_suit_sculpture.png" alt="Marble Suit Sculpture – GIMP artistic effect">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Elegance<span style="color:var(--clr-gold)">.</span></h4>
+          <p>Premium fashion store offering curated luxury collections. Quality, style, and sophistication in every piece.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="about.html">Our Story</a><br>
+          <a href="sections.html">Categories</a><br>
+          <a href="gallery.html">Collection</a><br>
+          <a href="contact.html">Team</a>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="sections.html">Men</a><br>
+          <a href="sections.html">Women</a><br>
+          <a href="sections.html">Kids</a><br>
+          <a href="styles.html">Trends</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>Jazan, Saudi Arabia</p>
+          <p>info@elegancestore.com</p>
+          <p>+966 XX XXX XXXX</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elegance Fashion Store — ITEC-241 Multimedia Applications Project, Jazan University</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script>
+    // Mobile Nav
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navLinks.classList.remove('open');
+      });
+    });
+
+    // Scroll Reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+    }, { threshold: 0.15 });
+    reveals.forEach(el => observer.observe(el));
+
+    // Morphing Toggle (onclick JS)
+    let showingOld = true;
+    function toggleMorph() {
+      const oldImg = document.getElementById('morphOld');
+      const newImg = document.getElementById('morphNew');
+      const label  = document.getElementById('morphLabel');
+      if (showingOld) {
+        oldImg.classList.replace('visible', 'hidden');
+        newImg.classList.replace('hidden', 'visible');
+        label.innerHTML = '👆 Click to morph: Currently showing <strong>2026 Modern</strong>';
+      } else {
+        newImg.classList.replace('visible', 'hidden');
+        oldImg.classList.replace('hidden', 'visible');
+        label.innerHTML = '👆 Click to morph: Currently showing <strong>1920s Classic</strong>';
+      }
+      showingOld = !showingOld;
+    }
+  </script>
+</body>
+</html>

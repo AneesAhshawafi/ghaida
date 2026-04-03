@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elegance Fashion Store – Discover luxury fashion collections for Men, Women and Kids. Premium clothing, shoes and accessories.">
+  <title>Elegance Fashion Store — Home</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION (Flexbox – Sticky) ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Elegance<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="sections.html">Categories</a></li>
+        <li><a href="styles.html">Trends</a></li>
+        <li><a href="gallery.html">Collection</a></li>
+        <li><a href="videos.html">Showcase</a></li>
+        <li><a href="animation.html">Digital Art</a></li>
+        <li><a href="contact.html">Team</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <!-- MULTIMEDIA: Synfig Studio GIF Animation used as hero banner background -->
+    <div class="hero-bg">
+      <img src="animations/banner.gif" alt="Animated fashion banner created in Synfig Studio">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <!-- MULTIMEDIA: GIMP 3D Text Effect image used as headline -->
+      <img src="Images/luxury_fashion_text.png" alt="Elegance Fashion – 3D Text Effect created in GIMP" class="headline-img fade-up">
+      <p class="fade-up delay-2">Curated luxury fashion for the modern connoisseur. Discover collections that define elegance.</p>
+      <div class="fade-up delay-3">
+        <a href="gallery.html" class="btn btn-filled">Explore Collection</a>
+        <a href="about.html" class="btn" style="margin-left:.8rem;">Our Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED CATEGORIES ========== -->
+  <section class="section-pad" id="featured">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="gold-text">Shop by Category</h2>
+        <div class="divider"></div>
+        <p>Explore our curated collections for every style and occasion</p>
+      </div>
+      <div class="grid-3 reveal">
+        <!-- Men -->
+        <a href="sections.html" class="category-card">
+          <img src="men.jpg" alt="Men's Collection">
+          <div class="cat-overlay">
+            <h3 class="gold-text">Men</h3>
+            <p>Suits, shirts & formal wear</p>
+          </div>
+        </a>
+        <!-- Women -->
+        <a href="sections.html" class="category-card">
+          <img src="women.jpg" alt="Women's Collection">
+          <div class="cat-overlay">
+            <h3 class="gold-text">Women</h3>
+            <p>Dresses, tops & accessories</p>
+          </div>
+        </a>
+        <!-- Kids -->
+        <a href="sections.html" class="category-card">
+          <img src="kids.jpg" alt="Kids Collection">
+          <div class="cat-overlay">
+            <h3 class="gold-text">Kids</h3>
+            <p>Playful styles for little ones</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HIGHLIGHTS ========== -->
+  <section class="section-pad" style="background:var(--clr-surface);" id="highlights">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="gold-text">New Arrivals</h2>
+        <div class="divider"></div>
+        <p>Fresh styles just added to our exclusive collection</p>
+      </div>
+      <div class="grid-4 reveal">
+        <div class="card fade-up delay-1">
+          <img src="Floral Dress.jpg" alt="Floral Dress">
+          <div class="card-body">
+            <h3>Floral Dress</h3>
+            <p>Elegant summer essential</p>
+            <div class="price">SAR 450</div>
+          </div>
+        </div>
+        <div class="card fade-up delay-2">
+          <img src="Slim Jacket.jpg" alt="Slim Jacket">
+          <div class="card-body">
+            <h3>Slim Jacket</h3>
+            <p>Modern tailored fit</p>
+            <div class="price">SAR 780</div>
+          </div>
+        </div>
+        <div class="card fade-up delay-3">
+          <img src="High Heels.jpg" alt="High Heels">
+          <div class="card-body">
+            <h3>High Heels</h3>
+            <p>Statement luxury heels</p>
+            <div class="price">SAR 620</div>
+          </div>
+        </div>
+        <div class="card fade-up delay-4">
+          <img src="Gold Ring.jpg" alt="Gold Ring">
+          <div class="card-body">
+            <h3>Gold Ring</h3>
+            <p>24K gold plated ring</p>
+            <div class="price">SAR 1,200</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Elegance<span style="color:var(--clr-gold)">.</span></h4>
+          <p>Premium fashion store offering curated luxury collections. Quality, style, and sophistication in every piece.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="about.html">Our Story</a><br>
+          <a href="sections.html">Categories</a><br>
+          <a href="gallery.html">Collection</a><br>
+          <a href="contact.html">Team</a>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="sections.html">Men</a><br>
+          <a href="sections.html">Women</a><br>
+          <a href="sections.html">Kids</a><br>
+          <a href="styles.html">Trends</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>Jazan, Saudi Arabia</p>
+          <p>info@elegancestore.com</p>
+          <p>+966 XX XXX XXXX</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elegance Fashion Store — ITEC-241 Multimedia Applications Project, Jazan University</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script>
+    // Mobile Nav Toggle
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navLinks.classList.toggle('open');
+    });
+
+    // Close nav on link click
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navLinks.classList.remove('open');
+      });
+    });
+
+    // Scroll Reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.15 });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

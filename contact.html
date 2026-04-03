@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet the Elegance Fashion Store project team. ITEC-241 Multimedia Applications, Jazan University.">
+  <title>Team — Elegance Fashion Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Elegance<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="sections.html">Categories</a></li>
+        <li><a href="styles.html">Trends</a></li>
+        <li><a href="gallery.html">Collection</a></li>
+        <li><a href="videos.html">Showcase</a></li>
+        <li><a href="animation.html">Digital Art</a></li>
+        <li><a href="contact.html" class="active">Team</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1 class="gold-text">Project Team</h1>
+      <p>ITEC-241 Multimedia Applications — Jazan University</p>
+    </div>
+  </section>
+
+  <!-- TEAM TABLE -->
+  <section class="section-pad" id="team">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="gold-text">Team Members</h2>
+        <div class="divider"></div>
+        <p>The creative minds behind Elegance Fashion Store</p>
+      </div>
+      <div class="table-wrapper reveal">
+        <!-- HTML TABLE: Student data with Name, ID, Email, Group -->
+        <table class="styled-table" id="team-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Student Name</th>
+              <th>Student ID</th>
+              <th>Email</th>
+              <th>Group</th>
+              <th>Role</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Student Name 1</td>
+              <td>44XXXXXXX</td>
+              <td>student1@stu.jazanu.edu.sa</td>
+              <td>Group A</td>
+              <td>Team Leader & Developer</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Student Name 2</td>
+              <td>44XXXXXXX</td>
+              <td>student2@stu.jazanu.edu.sa</td>
+              <td>Group A</td>
+              <td>UI/UX Designer</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Student Name 3</td>
+              <td>44XXXXXXX</td>
+              <td>student3@stu.jazanu.edu.sa</td>
+              <td>Group A</td>
+              <td>GIMP Effects Specialist</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Student Name 4</td>
+              <td>44XXXXXXX</td>
+              <td>student4@stu.jazanu.edu.sa</td>
+              <td>Group A</td>
+              <td>Synfig Animator</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Student Name 5</td>
+              <td>44XXXXXXX</td>
+              <td>student5@stu.jazanu.edu.sa</td>
+              <td>Group A</td>
+              <td>Video Editor</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section class="section-pad" style="background:var(--clr-surface);" id="contact-form">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="gold-text">Get in Touch</h2>
+        <div class="divider"></div>
+        <p>Have questions about the project? Reach out to us</p>
+      </div>
+      <form class="contact-form reveal" onsubmit="event.preventDefault();alert('Message sent! Thank you.');">
+        <input type="text" placeholder="Your Name" required id="contact-name">
+        <input type="email" placeholder="Your Email" required id="contact-email">
+        <input type="text" placeholder="Subject" id="contact-subject">
+        <textarea placeholder="Your Message" required id="contact-message"></textarea>
+        <button type="submit" class="btn btn-filled" style="align-self:center;">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- PROJECT INFO -->
+  <section class="section-pad" id="project-info">
+    <div class="container">
+      <div class="grid-3 reveal">
+        <div class="trend-card">
+          <div class="trend-icon">🎓</div>
+          <h3 class="gold-text">Course</h3>
+          <p>ITEC-241<br>Multimedia Applications</p>
+        </div>
+        <div class="trend-card">
+          <div class="trend-icon">🏫</div>
+          <h3 class="gold-text">University</h3>
+          <p>Jazan University<br>College of Computer Science</p>
+        </div>
+        <div class="trend-card">
+          <div class="trend-icon">📅</div>
+          <h3 class="gold-text">Semester</h3>
+          <p>Second Semester<br>2025–2026</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col"><h4>Elegance<span style="color:var(--clr-gold)">.</span></h4><p>Premium fashion store. Quality and sophistication.</p></div>
+        <div class="footer-col"><h4>Quick Links</h4><a href="about.html">Our Story</a><br><a href="sections.html">Categories</a><br><a href="gallery.html">Collection</a><br><a href="contact.html">Team</a></div>
+        <div class="footer-col"><h4>Categories</h4><a href="sections.html">Men</a><br><a href="sections.html">Women</a><br><a href="sections.html">Kids</a></div>
+        <div class="footer-col"><h4>Contact</h4><p>Jazan, Saudi Arabia</p><p>info@elegancestore.com</p></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Elegance Fashion Store — ITEC-241, Jazan University</p></div>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger=document.getElementById('hamburger'),navLinks=document.getElementById('navLinks');
+    hamburger.addEventListener('click',()=>{hamburger.classList.toggle('active');navLinks.classList.toggle('open');});
+    navLinks.querySelectorAll('a').forEach(l=>l.addEventListener('click',()=>{hamburger.classList.remove('active');navLinks.classList.remove('open');}));
+    document.querySelectorAll('.reveal').forEach(el=>new IntersectionObserver(e=>e.forEach(en=>{if(en.isIntersecting)en.target.classList.add('active')}),{threshold:.15}).observe(el));
+  </script>
+</body>
+</html>

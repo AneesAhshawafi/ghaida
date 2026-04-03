@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Men - Clothing Store</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background: #f5f5f5; margin: 0; padding: 0; }
+        .nav { background: black; padding: 15px; }
+        .nav a { color: white; margin: 10px; text-decoration: none; font-size: 18px; }
+        h1 { animation: colorChange 3s infinite; }
+        @keyframes colorChange { 0%{color:black;} 50%{color:pink;} 100%{color:black;} }
+        .product-list { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; padding: 30px 5%; }
+        .product-card { border: 1px solid #ddd; background: #fff; padding: 15px; width: 160px; border-radius: 8px; }
+        .product-card img { width: 100%; height: 140px; object-fit: cover; border-radius: 8px; margin-bottom: 10px; }
+        .product-name { color: #333; font-size: 14px; margin: 8px 0; }
+        .price-tag { color: #e91e63; font-weight: bold; display: block; margin: 5px 0 10px; }
+        .add-cart-btn { background-color: #ffcccc; border: none; color: #444; padding: 8px 20px; cursor: pointer; border-radius: 20px; font-size: 14px; }
+        .add-cart-btn:hover { background-color: #e91e63; color: white; }
+        footer { background-color: #1a1a1a; color: white; padding: 20px; margin-top: 40px; }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="departments.html">Departments</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+        <a href="media.html">Media</a>
+    </div>
+    <h1>Men's Collection 👔</h1>
+    <p>Smart & Casual Styles</p>
+    <div class="product-list">
+        <div class="product-card"><img src="Formal Shirt.jpg"><p class="product-name">Formal Shirt</p><span class="price-tag">SAR 110</span><button class="add-cart-btn">Shop Now</button></div>
+        <div class="product-card"><img src="Slim Jacket.jpg"><p class="product-name">Slim Jacket</p><span class="price-tag">SAR 249</span><button class="add-cart-btn">Shop Now</button></div>
+        <div class="product-card"><img src="Classic Jeans.jpg"><p class="product-name">Classic Jeans</p><span class="price-tag">SAR 150</span><button class="add-cart-btn">Shop Now</button></div>
+        <div class="product-card"><img src="Polo T-Shirt.jpg"><p class="product-name">Polo T-Shirt</p><span class="price-tag">SAR 75</span><button class="add-cart-btn">Shop Now</button></div>
+        <div class="product-card"><img src="Cargo Shorts.jpg"><p class="product-name">Cargo Shorts</p><span class="price-tag">SAR 90</span><button class="add-cart-btn">Shop Now</button></div>
+        <div class="product-card"><img src="Leather Gloves.jpg"><p class="product-name">Leather Gloves</p><span class="price-tag">SAR 55</span><button class="add-cart-btn">Shop Now</button></div>
+    </div>
+    <footer>©️ 2026 Perfect Clothing Store - All Rights Reserved.</footer>
+</body>
+</html>
